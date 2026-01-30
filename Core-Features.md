@@ -15,3 +15,8 @@ The extension provides a live, interactive preview of your API specifications.
 * **Visual Status**: A top-level banner displays the total count of unused items.
 * **Smart Deletion**: A "Delete All" feature uses a bottom-to-top deletion strategy, ensuring line numbers remain accurate during batch removals.
 * **Metadata Cleanup**: Automatically removes associated comments like `# UNUSED:`.
+
+## Deep Navigation
+* **Source Button**: Every API endpoint in the preview includes a "Source" button. Clicking it jumps the editor cursor directly to the specific path and HTTP method (GET, POST, etc.) declaration.
+
+* **Definition Mapping**: Clicking an unused definition in the preview panel navigates the editor to its exact declaration for quick review.
